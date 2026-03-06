@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307036559514",
+    "project_id": "fhirflutterfirebase",
+    "storage_bucket": "fhirflutterfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307036559514:android:c84cbb6d36806395446723",
+        "android_client_info": {
+          "package_name": "com.example.patienfirebaseflutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1fQR4PECNHUJWz2K9awTuZBXgfKBlbjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
